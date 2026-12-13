@@ -21,7 +21,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 def run_pipeline(symbol:str = "IBM"):
-    symbol = symbol.upper().strip()
+    symbol = symbol.strip().upper()
 
     logger.info(
         "Starting stock market pipeline for %s",
