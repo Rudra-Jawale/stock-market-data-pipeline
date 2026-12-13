@@ -20,13 +20,13 @@ def fetch_stock_data(symbol: str) -> dict:
 
     if not api_key:
         raise ValueError("Alpha Vantage API key is missing.")
-    symbol = symbol.upper().strip()
+    symbol = symbol.strip().upper()
 
     if not symbol:
         raise ValueError("Stock symbol cannot be empty.")
 
     params = {
-        "fucntion" : "TIME_SERIES_DAILY",
+        "function" : "TIME_SERIES_DAILY",
         "symbol": symbol,
         "outputsie": "compact",
         "apikey": api_key
